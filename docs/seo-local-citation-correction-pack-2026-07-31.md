@@ -13,7 +13,7 @@ Fresh Search Console data is unavailable because OAuth token refresh returns `Ba
 
 | Source | Current public signal | Risk / interpretation | Required action after approval |
 | --- | --- | --- | --- |
-| Go Marketing homepage | `Suite 201, 276 Pitt Street, NSW 2000`; `02 9909 6785`; `info@gomarketing.net.au` | Treat as the likely customer-facing source, but the business owner must confirm it | Approve or correct the canonical customer-facing address and phone |
+| Go Marketing homepage | `Suite 201, 276 Pitt Street, NSW 2000`; `info@gomarketing.net.au` | Treat as the likely customer-facing source, but the business owner must confirm it | Approve or correct the canonical customer-facing address and phone |
 | Indexed `/cn/index.html` result | `Level 35, International Tower One, 100 Barangaroo Ave, Barangaroo NSW 2000`; `02 9127 9857` | Conflicts with the current homepage and can confuse customers/search engines | After confirmation, align the live Chinese contact details and request recrawl; do not change before approval |
 | Australian Business Register, ABN 35 657 068 721 | Active entity; main business location `NSW 2037` | Postcode-only legal signal may legitimately differ from the customer-facing location | Confirm the role of the registered/principal address; update only through the proper legal channel if actually outdated |
 | Dun & Bradstreet | `UNIT 101 170 ROSS STREET, FOREST LODGE NSW 2037`; industry shown as lawn/garden retail | Address and industry conflict with the site's current marketing-agency positioning | Claim/correct the profile with approved legal/contact details and an accurate marketing-services classification |

@@ -135,5 +135,5 @@
   ];
   window.GoMarketingHelp = Object.freeze({version: '2026-10-06-public-1', publicationApproved: true,
     categories, entries, popular: ['xhs-routes', 'quote', 'website', 'crm', 'app', 'confidentiality'],
-    contacts: {whatsapp: 'https://wa.me/61450428693', email: 'mailto:info@gomarketing.net.au', phone: 'tel:+61299096785'}});
+    contacts: {whatsapp: 'https://wa.me/61450428693', email: 'mailto:info@gomarketing.net.au'}});
 })();

@@ -68,7 +68,7 @@ test('service boundaries do not turn targets, reporting or a refund suggestion i
 
 test('FAQ contacts have no prefilled transcript or tracking and no search is persisted or sent', () => {
   assert.deepEqual(JSON.parse(JSON.stringify(data.contacts)), {
-    whatsapp: 'https://wa.me/61450428693', email: 'mailto:info@gomarketing.net.au', phone: 'tel:+61299096785'
+    whatsapp: 'https://wa.me/61450428693', email: 'mailto:info@gomarketing.net.au'
   });
   const source = ['faq-data.js', 'search.js', 'help.js', 'index.html'].map(file => read('help/' + file)).join('\n');
   assert.doesNotMatch(source, /\bfetch\s*\(|XMLHttpRequest|WebSocket|EventSource|sendBeacon|localStorage|sessionStorage|indexedDB|document\.cookie|innerHTML|127\.0\.0\.1|\/api\//);

@@ -11,7 +11,6 @@ const LEGAL_NAME = "Go Marketing Pty Ltd";
 const SOCIAL_IMAGE = `${SITE_URL}/images/logo.png`;
 const LOGO_IMAGE = `${SITE_URL}/images/newlogoblack.jpeg`;
 const EMAIL = "info@gomarketing.net.au";
-const TELEPHONE = "+61299096785";
 const AGENCY_DESCRIPTION =
   "Go Marketing is a Sydney-based bilingual marketing agency helping hospitality, property, wellness and service-based businesses build stronger trust, clearer communication and better visibility across Chinese-Australian and mainstream Australian markets.";
 const CHINESE_AGENCY_DESCRIPTION =
@@ -328,7 +327,6 @@ function agencyNode(description) {
     logo: LOGO_IMAGE,
     image: SOCIAL_IMAGE,
     email: EMAIL,
-    telephone: TELEPHONE,
     address: {
       "@type": "PostalAddress",
       streetAddress: "Suite 201, 276 Pitt Street",
@@ -349,7 +347,6 @@ function agencyNode(description) {
         "@type": "ContactPoint",
         contactType: "customer support",
         email: EMAIL,
-        telephone: TELEPHONE,
         availableLanguage: ["English", "Chinese"],
         areaServed: "AU",
       },

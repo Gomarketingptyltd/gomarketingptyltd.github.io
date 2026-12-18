@@ -14,10 +14,10 @@
       contactNote: '不需要先填表。打开联系渠道后，由你自行发送消息。',
       answerNote: '以上为一般服务说明。具体范围、费用与合作条款，由团队与你书面确认。',
       related: '你可能还想了解', askAboutThis: '进一步咨询团队', placeholder: '例如：报价、App', serviceLabel: '服务咨询 · 常见问题',
-      privacyTitle: '搜索与隐私', privacyBody: '问题搜索只在你的浏览器内进行，不调用 AI，不保存搜索历史，也不向团队发送输入。联系链接不携带你的搜索内容。打开 WhatsApp、邮件或电话后，将使用相应服务的数据处理方式。请勿输入个人信息或保密资料。',
+      privacyTitle: '搜索与隐私', privacyBody: '问题搜索只在你的浏览器内进行，不调用 AI，不保存搜索历史，也不向团队发送输入。联系链接不携带你的搜索内容。打开 WhatsApp 或邮件后，将使用相应服务的数据处理方式。请勿输入个人信息或保密资料。',
       unknownTitle: '这个问题，直接和我们聊聊', unknownBody: '暂时没有对应的常见问题。告诉团队你的具体情况，我们会进一步确认。',
       privacyHeading: '请不要输入私人或保密信息', privacyDescription: '这里无需填写联系方式、密码或客户记录。这些内容没有被发送；请清除后只输入问题，或直接联系团队。',
-      contactHeading: '可以直接联系团队', contactDescription: '选择 WhatsApp、邮件或电话即可，不需要继续回答问题或填写表单。',
+      contactHeading: '可以直接联系团队', contactDescription: '选择 WhatsApp 或邮件即可，不需要继续回答问题或填写表单。',
       count: n => n + ' 个问题', nav: '问题主题', whatsappLabel: '通过 WhatsApp 联系 Go Marketing', brandLabel: 'Go Marketing 官网'
     },
     en: {
@@ -29,10 +29,10 @@
       contactNote: 'No form required. Opening a contact channel does not send a message for you.',
       answerNote: 'These are general service details. The team confirms scope, fees and terms with you in writing.',
       related: 'You may also want to know', askAboutThis: 'Discuss this with our team', placeholder: 'Try: pricing', serviceLabel: 'Service enquiries · Common questions',
-      privacyTitle: 'Search & privacy', privacyBody: 'Question searches run only in your browser. They do not call AI, save search history or send your input to the team. Contact links do not contain your search. If you open WhatsApp, email or phone, that service’s data practices apply. Do not enter personal or confidential information.',
+      privacyTitle: 'Search & privacy', privacyBody: 'Question searches run only in your browser. They do not call AI, save search history or send your input to the team. Contact links do not contain your search. If you open WhatsApp or email, that service’s data practices apply. Do not enter personal or confidential information.',
       unknownTitle: 'Let’s discuss that directly', unknownBody: 'There is no matching answer in these common questions. Tell the team about your situation so we can clarify it with you.',
       privacyHeading: 'Please keep private information out', privacyDescription: 'Contact details, passwords and customer records are not needed here. Your input has not been sent. Clear it and enter only your question, or contact the team directly.',
-      contactHeading: 'Speak directly with our team', contactDescription: 'Choose WhatsApp, email or phone. You do not have to answer more questions or complete a form.',
+      contactHeading: 'Speak directly with our team', contactDescription: 'Choose WhatsApp or email. You do not have to answer more questions or complete a form.',
       count: n => n === 1 ? '1 question' : n + ' questions', nav: 'Question topics', whatsappLabel: 'Contact Go Marketing on WhatsApp', brandLabel: 'Go Marketing website'
     }
   };
